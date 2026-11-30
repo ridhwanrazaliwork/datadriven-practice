@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_goat_6769), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-30 |
 | [The Unbroken Line](./practice/python/the-unbroken-line) | Python | Medium | 2026-11-29 |
 
 <!-- datadriven:index:end -->
