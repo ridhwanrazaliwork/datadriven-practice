@@ -1,0 +1,114 @@
+{
+  "tables": [
+    {
+      "name": "fact_loan_app",
+      "properties": {
+        "storageFormat": "parquet"
+      },
+      "columns": [
+        {
+          "name": "application_id",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "customer_sk",
+          "type": "BIGINT",
+          "key": "sk"
+        },
+        {
+          "name": "applied_date_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "status",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "is_approved",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "is_funded",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "offer_id",
+          "type": "INT"
+        },
+        {
+          "name": "loan_id",
+          "type": "INT"
+        },
+        {
+          "name": "offered_amount",
+          "type": "INT"
+        },
+        {
+          "name": "funded_amount",
+          "type": "INT"
+        }
+      ]
+    },
+    {
+      "name": "dim_customer",
+      "columns": [
+        {
+          "name": "customer_sk",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "credit_segment"
+        }
+      ]
+    },
+    {
+      "name": "dim_date",
+      "columns": [
+        {
+          "name": "date_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "full_date",
+          "type": "DATE"
+        },
+        {
+          "name": "month_name",
+          "type": "INT"
+        },
+        {
+          "name": "year",
+          "type": "INT"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "fact_loan_app",
+        "column": "customer_sk"
+      },
+      "to": {
+        "table": "dim_customer",
+        "column": "customer_sk"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_loan_app",
+        "column": "applied_date_id"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_id"
+      },
+      "foreign_key": true
+    }
+  ]
+}

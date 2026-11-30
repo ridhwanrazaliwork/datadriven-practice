@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_goat_6769), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Approval and After](./practice/data_modeling/approval-and-after) | Data Modeling | Medium | 2026-11-30 |
 | [Impressions by Search Keyword](./practice/spark/impressions-by-search-keyword) | Spark | Hard | 2026-11-30 |
 | [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-11-30 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-30 |
