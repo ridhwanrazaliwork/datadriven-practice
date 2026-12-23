@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_goat_6769), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [30-Day Page View Counts](./practice/spark/30-day-page-view-counts) | Spark | Medium | 2026-12-02 |
+| [Three Days Short](./practice/spark/three-days-short) | Spark | Medium | 2026-12-02 |
 | [The Keyholders](./practice/spark/the-keyholders) | Spark | Easy | 2026-12-02 |
 | [Approval and After](./practice/data_modeling/approval-and-after) | Data Modeling | Hard | 2026-11-30 |
 | [Impressions by Search Keyword](./practice/spark/impressions-by-search-keyword) | Spark | Medium | 2026-11-30 |
