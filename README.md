@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_goat_6769), committed
 | [The Keyholders](./practice/spark/the-keyholders) | Spark | Easy | 2026-12-02 |
 | [Approval and After](./practice/data_modeling/approval-and-after) | Data Modeling | Hard | 2026-11-30 |
 | [Impressions by Search Keyword](./practice/spark/impressions-by-search-keyword) | Spark | Medium | 2026-11-30 |
-| [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-11-30 |
+| [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-11-30 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-30 |
 | [The Unbroken Line](./practice/python/the-unbroken-line) | Python | Hard | 2026-11-29 |
 
